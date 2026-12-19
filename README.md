@@ -6,7 +6,8 @@
 
 <a href="https://github.com/Edison21F"><img src="https://img.shields.io/badge/GitHub-Edison21F-0d1117?style=for-the-badge&logo=github&logoColor=22d3ee&labelColor=0d1117&color=22d3ee" alt="GitHub"/></a>
 <img src="https://img.shields.io/badge/Quito-Ecuador-0d1117?style=for-the-badge&logo=googlemaps&logoColor=a78bfa&labelColor=0d1117&color=a78bfa" alt="Ubicación"/>
-<img src="https://img.shields.io/badge/Disponible_para-proyectos-0d1117?style=for-the-badge&logo=statuspage&logoColor=f472b6&labelColor=0d1117&color=f472b6" alt="Disponibilidad"/>
+<img src="https://img.shields.io/badge/Tecn%C3%B3logo_en-Desarrollo_de_Software-0d1117?style=for-the-badge&logo=codeforces&logoColor=f472b6&labelColor=0d1117&color=f472b6" alt="Tecnólogo en Desarrollo de Software"/>
+<img src="https://img.shields.io/badge/Experiencia-desde_oct_2025-0d1117?style=for-the-badge&logo=clockify&logoColor=22d3ee&labelColor=0d1117&color=22d3ee" alt="Experiencia desde octubre 2025"/>
 <img src="https://komarev.com/ghpvc/?username=Edison21F&style=for-the-badge&color=22d3ee&label=VISITAS&labelColor=0d1117" alt="Visitas"/>
 
 <br/><br/>
@@ -19,7 +20,7 @@
 
 ## 👋 Sobre mí
 
-Desarrollo **software a medida de punta a punta**: desde la app móvil que se usa en la calle sin cobertura, hasta el ERP que mueve la administración de una empresa pública. Me gusta el trabajo donde el sistema tiene que *funcionar de verdad*: datos reales, usuarios con distintos roles, reglas de negocio complicadas y cero margen para que se caiga.
+Soy **Tecnólogo en Desarrollo de Software** y trabajo profesionalmente como desarrollador desde **octubre de 2025**. Desarrollo **software a medida de punta a punta**: desde la app móvil que se usa en la calle sin cobertura, hasta el ERP que mueve la administración de una empresa pública. Me gusta el trabajo donde el sistema tiene que *funcionar de verdad*: datos reales, usuarios con distintos roles, reglas de negocio complicadas y cero margen para que se caiga.
 
 - 🏗️ Diseño **APIs y monorepos** (NestJS, FastAPI, Django) con bases de datos relacionales bien modeladas.
 - 📱 Construyo **apps móviles offline-first** en Flutter, con sincronización, GPS y cámara.
@@ -69,7 +70,18 @@ Desarrollo **software a medida de punta a punta**: desde la app móvil que se us
 
 <table>
 <tr>
-<td width="4%" align="center">🏛️</td>
+<td width="4%" align="center">💻</td>
+<td>
+
+**Desarrollador de Software**<br/>
+<sub>📅 Octubre 2025 – Actualidad</sub>
+
+Desde que empecé a trabajar como desarrollador he construido y mantenido sistemas completos: del modelado de la base de datos y las APIs, a las aplicaciones web y móviles que usa el equipo en el día a día. Esto es lo que he hecho en ese tiempo:
+
+</td>
+</tr>
+<tr>
+<td align="center">🏛️</td>
 <td>
 
 **ERP y sistemas para el sector público**<br/>
@@ -113,6 +125,15 @@ SIGIP, sistema de inventarios y préstamos de insumos para el IST Yavirac, desar
 </td>
 </tr>
 </table>
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+## 🎓 Formación
+
+| | |
+| :-- | :-- |
+| 🏅 **Tecnólogo en Desarrollo de Software** | Formación técnica y tecnológica en análisis, diseño, programación y bases de datos |
+| 🧭 **Aprendizaje continuo** | Flutter, arquitectura de APIs, monorepos, DevOps básico con Docker |
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
